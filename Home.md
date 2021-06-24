@@ -53,7 +53,7 @@ Wiki→DBは詳細ページにジャンプするのではなく検索するだ�
 「Ⅳ」は「IとV」に置き換わっていることが分かります（[カード検索結果「Ⅳ」](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=1&sess=1&keyword=%E2%85%A3&stype=1&ctype=&starfr=&starto=&pscalefr=&pscaleto=&linkmarkerfr=&linkmarkerto=&atkfr=&atkto=&deffr=&defto=&othercon=2)  ）。ほかの文字も何らかに置き換わっているために検索にヒットしないと思われます。  
 
 - 一部の旧字体。確認済みは「神」。「神」に変換されヒットしないみたいです。  
-[カード検索結果「神ヌメロニアス」](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=1&sess=1&keyword=%EF%A8%99%E3%83%8C%E3%83%A1%E3%83%AD%E3%83%8B%E3%82%A2%E3%82%B9&stype=1&ctype=&starfr=&starto=&pscalefr=&pscaleto=&linkmarkerfr=&linkmarkerto=&atkfr=&atkto=&deffr=&defto=&othercon=2)
+[カード検索結果「神」](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=1&sess=1&keyword=%EF%A8%99&stype=1&ctype=&starfr=&starto=&pscalefr=&pscaleto=&linkmarkerfr=&linkmarkerto=&atkfr=&atkto=&deffr=&defto=&othercon=2)
 
 よって、以下のカードたちを公式データベースでフルネーム検索しても、「いません」。かわいそう。
 
