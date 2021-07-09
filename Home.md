@@ -61,6 +61,10 @@ ChromeウェブストアまたはFirefox Add-onsからインストールして�
 
 # クレジット
 
+## 作成者
+- Program and Extension-Icon : 湯ノ宮
+- Navigation-Icon : デリカット三席 ([@Sanseki3](https://twitter.com/Sanseki3))
+
 ## ライブラリ
 [encoding.js](https://github.com/polygonplanet/encoding.js)
 /
