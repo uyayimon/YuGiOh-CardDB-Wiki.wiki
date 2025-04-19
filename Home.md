@@ -24,7 +24,7 @@ ChromeウェブストアまたはFirefox Add-onsからインストールして�
 |拡張機能アイコン|ナビゲーションアイコン| 
 |:----------:|:---------:|
 | ツールバー | ページ内  |
-| ![icon-128x128](https://user-images.githubusercontent.com/69983803/123143786-e3ae5200-d495-11eb-8749-3c0e93e8bedf.png) | ![iconDW-128x128](https://user-images.githubusercontent.com/69983803/124602333-b30de580-dea3-11eb-8e02-f7acd088c8d6.png) |
+| ![icon-128x128](https://github.com/uyayimon/YuGiOh-CardDB-Wiki/blob/main/icons/icon-128x128.png) | ![iconDW-128x128](https://user-images.githubusercontent.com/69983803/124602333-b30de580-dea3-11eb-8e02-f7acd088c8d6.png) |
 
 <Br>
 
