@@ -49,7 +49,7 @@ Wiki→DBは詳細ページにジャンプするのではなく検索するだ�
 
 また、グレイヴ・アクセント（例：[Nouvellez Auberge 『À Table』 | カード詳細 | 遊戯王ニューロン](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18745)）や、  
 アキュート・アクセント（例：[Recette de Spécialité～料理長自慢のレシピ～ | カード詳細 | 遊戯王ニューロン](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18750)）  
-を含む文字についても、Wikiでは表示できないため変換がされています（À→Ａ、à→ａなど）。  
+を含む文字についても、かつてはWikiでは表示できないため変換がしていた（À→Ａ、à→ａなど）。  
 これらについては変換表を用意し、今後登場するカードにも対応したつもりですが抜け漏れがあるかもしれません。また更新します。
 
 2026/12/05追記：
